@@ -2,6 +2,22 @@
 
 An awesome list of sites/books/tools/podcasts about green IT and sustainable software engineering. Because ecology matters!
 
+## Contents
+
+- [Context & Research](#context--research)
+- [Books & Publications](#books--publications)
+- [Podcasts](#podcasts)
+- [Organizations & Foundations](#organizations--foundations)
+- [Regulation](#regulation)
+- [Standards & Specifications](#standards--specifications)
+- [Tools & Frameworks](#tools--frameworks)
+- [Green AI](#green-ai)
+- [Good Practices & Guidelines](#good-practices--guidelines)
+- [Awesome Lists & GitHub Resources](#awesome-lists--github-resources)
+- [Articles & Blog Posts](#articles--blog-posts)
+- [Companies & Startups](#companies--startups)
+- [Conferences & Workshops](#conferences--workshops)
+
 ## Context & Research
 
 The necessity of changing our habits:
