@@ -39,7 +39,6 @@ The necessity of changing our habits:
 - [GreenIT.fr](https://www.greenit.fr/) - The main French organization about green IT
 - [Green Code Lab](https://www.greencodelab.fr/) - Association promoting eco-design
 - [Alliance Green IT](http://alliancegreenit.org/)
-- [GreenIT Monaco](http://www.greenit-monaco.com/en/)
 
 ## Standards & Specifications
 
@@ -106,6 +105,7 @@ The necessity of changing our habits:
 ### Measurement & Consulting
 - [Greenspector](https://greenspector.com/) - Mobile and web app environmental impact measurement
 - [Climatiq](https://www.climatiq.io/) - Carbon intelligence API for products and supply chains
+- [GreenIT Monaco](http://www.greenit-monaco.com/en/) - Green IT consulting firm
 - [EcoGrader](https://ecograder.com/) - Website eco-conception ranking
 - [Mightybytes](https://www.mightybytes.com/) - Sustainable web design and development
 
