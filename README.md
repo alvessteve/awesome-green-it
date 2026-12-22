@@ -37,6 +37,12 @@ The necessity of changing our habits:
 - [Green Code Lab](https://www.greencodelab.fr/) (FR) - Association promoting eco-design
 - [Alliance Green IT](https://alliancegreenit.org/) (FR) - Association for responsible digital technology
 
+## Regulation
+
+- [RGESN](https://www.arcep.fr/mes-demarches-et-services/entreprises/fiches-pratiques/referentiel-general-ecoconception-services-numeriques.html) (FR) - General framework for the eco-design of digital services, by Arcep and Arcom with ADEME and others
+- [Loi REEN](https://aida.ineris.fr/reglementation/loi-ndeg-2021-1485-151121-visant-a-reduire-lempreinte-environnementale-numerique) (FR) - French law of November 2021 to reduce the environmental footprint of digital technology
+- [Corporate Sustainability Reporting Directive (CSRD)](https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en) - EU rules on social and environmental reporting by large and listed companies
+
 ## Standards & Specifications
 
 - [Software Carbon Intensity (SCI) Specification](https://sci.greensoftware.foundation/) - ISO/IEC 21031:2024 standard for measuring software carbon intensity
