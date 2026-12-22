@@ -51,7 +51,7 @@ The necessity of changing our habits:
 - [Cloud Carbon Footprint](https://www.cloudcarbonfootprint.org/) - Open source tool to measure cloud carbon emissions
 - [Green Metrics Tool](https://github.com/green-coding-solutions/green-metrics-tool) - Measure the energy consumption and carbon emissions of software
 
-### Cloud Provider Tools (2024-2025)
+### Cloud Provider Tools
 - [Google Cloud Carbon Footprint](https://cloud.google.com/carbon-footprint) - Carbon Sense suite with BigQuery integration
 - [Microsoft Azure Carbon Optimization](https://learn.microsoft.com/en-us/azure/carbon-optimization/overview) - Emissions data and optimization recommendations for Azure resources
 - [AWS Customer Carbon Footprint Tool](https://aws.amazon.com/sustainability/tools/aws-customer-carbon-footprint-tool/) - Track and forecast AWS usage emissions
