@@ -54,7 +54,7 @@ The necessity of changing our habits:
 - [Website Carbon Calculator](https://www.websitecarbon.com/) - Calculate your website's CO2 emissions
 - [Digital Carbon Online](https://www.digitalcarbon.online/) - Website carbon footprint calculator
 - [Cloud Carbon Footprint](https://www.cloudcarbonfootprint.org/) - Open source tool to measure cloud carbon emissions
-- [Green Metrics Tool](https://github.com/Green-Software-Foundation/awesome-green-software) - Impact Framework for measuring environmental impacts
+- [Green Metrics Tool](https://github.com/green-coding-solutions/green-metrics-tool) - Measure the energy consumption and carbon emissions of software
 
 ### Cloud Provider Tools (2024-2025)
 - [Google Cloud Carbon Footprint](https://cloud.google.com/carbon-footprint) - Carbon Sense suite with BigQuery integration
