@@ -88,6 +88,7 @@ The necessity of changing our habits:
 
 ### Programming Languages & Performance
 - [It's Not Easy Being Green: On the Energy Efficiency of Programming Languages](https://arxiv.org/abs/2410.05460) (2024) - Finds that the choice of programming language implementation has no significant impact on energy consumption beyond execution time
+- [creedengo](https://github.com/green-code-initiative) - Green Code Initiative's static analysis rules for more frugal code
 
 ### Sustainable UX
 - [Digital Sobriety Principles](https://www.ux-republic.com/en/digital-sobriety-towards-a-more-sustainable-and-ethical-digital-world/) - Minimalist design, dark mode, lazy loading
