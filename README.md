@@ -18,7 +18,7 @@ The necessity of changing our habits:
 
 ### Classic Resources
 - [115+ bonnes pratiques d'éco-conception web](https://ecoconceptionweb.com/) - French book with 115+ good practices for web eco-design
-- [Designing for Sustainability](https://www.amazon.com/_/dp/1491935774?tag=oreilly20-20) - A guide to building greener digital products and services (O'Reilly)
+- [Designing for Sustainability](https://www.amazon.com/dp/1491935774) - A guide to building greener digital products and services (O'Reilly)
 - [Green Patterns - Manuel d'éco-conception des logiciels](http://www.lulu.com/shop/green-code-lab/green-patterns-manuel-d%C3%A9co-conception-des-logiciels/paperback/product-18870559.html)
 
 ## Podcasts
