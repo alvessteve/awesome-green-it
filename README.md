@@ -76,8 +76,7 @@ The necessity of changing our habits:
 - [greenai.guide](https://greenai.guide/) - Plain-English guides to cutting the energy, carbon and water use of AI
 
 ### Programming Languages & Performance
-- Energy-efficient languages (2024 research): C, C++, Rust are the most energy-efficient
-- [It's Not Easy Being Green: On the Energy Efficiency of Programming Languages](https://arxiv.org/html/2410.05460v1) - 2024 study on language efficiency
+- [It's Not Easy Being Green: On the Energy Efficiency of Programming Languages](https://arxiv.org/abs/2410.05460) (2024) - Finds that the choice of programming language implementation has no significant impact on energy consumption beyond execution time
 
 ### Sustainable UX
 - [SUX Network Resources](https://sustainableuxnetwork.com/) - Sustainable UX Academy launched 2024
