@@ -86,16 +86,13 @@ The necessity of changing our habits:
 
 ## Articles & Blog Posts
 
-### Recent Articles (2024-2025)
-- [The 10 best tools to green your software](https://github.blog/open-source/social-impact/the-10-best-tools-to-green-your-software/) - GitHub Blog
-- [Carbon Dashboards in 2025: AWS vs Google vs Azure](https://medium.com/@robin_lemesle/carbon-dashboards-in-2025-aws-vs-google-vs-azure-a-reality-check-cd1c76412cfa) - Reality check on cloud providers
-- [Sustainable Software Engineering: Green Practices in 2025](https://techyknow.com/sustainable-software-engineering/)
-
-### Classic Articles
-- [De l'éco-conception logicielle](http://web.archive.org/web/20160605101323/http://blog.netapsys.fr:80/de-leco-conception-logicielle-12/)
-- [OCTO Technology - Green IT Articles](https://blog.octo.com/tag/green-it/)
-- [Impact écologique du numérique](https://www.24joursdeweb.fr/2018/impact-ecologique-du-numerique/)
-- [Carbon Footprint of the Internet](https://www.mightybytes.com/blog/carbon-footprint-internet/)
+- [The 10 best tools to green your software](https://github.blog/open-source/social-impact/the-10-best-tools-to-green-your-software/) (2024) - GitHub Blog
+- [Carbon Dashboards in 2025: AWS vs Google vs Azure](https://medium.com/@robin_lemesle/carbon-dashboards-in-2025-aws-vs-google-vs-azure-a-reality-check-cd1c76412cfa) (2025) - Reality check on cloud providers
+- [Sustainable Software Engineering: Green Practices in 2025](https://techyknow.com/sustainable-software-engineering/) (2025) - Overview of practices and tools
+- [De l'éco-conception logicielle](http://web.archive.org/web/20160605101323/http://blog.netapsys.fr:80/de-leco-conception-logicielle-12/) (FR, 2016) - Introduction to green IT and software eco-design (archived)
+- [OCTO Technology - Green IT Articles](https://blog.octo.com/tag/green-it/) (FR) - Articles from the OCTO Technology blog
+- [Impact écologique du numérique](https://www.24joursdeweb.fr/2018/impact-ecologique-du-numerique/) (FR, 2018) - What web professionals can do about digital environmental impact
+- [Carbon Footprint of the Internet](https://www.mightybytes.com/insights/carbon-footprint-internet/) (2013) - Ways to reduce your carbon footprint while browsing
 
 ## Companies & Startups
 
