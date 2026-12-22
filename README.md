@@ -6,8 +6,8 @@ An awesome list of sites/books/tools/podcasts about green IT and sustainable sof
 
 The necessity of changing our habits:
 - [World Scientists' Warning to Humanity (2017)](https://academic.oup.com/bioscience/article-abstract/doi/10.1093/biosci/bix125/4605229?redirectedFrom=fulltext)
-- [The Shift Project - Lean ICT: Towards Digital Sobriety](https://theshiftproject.org/en/publications/lean-ict/) - Research on ICT energy consumption and digital sobriety (2018-2024)
-- [The Shift Project - Deploying Digital Sobriety](https://theshiftproject.org/en/publications/deploying-digital-sobriety/) - Latest 2024 report on lean networks for resilient connected uses
+- [The Shift Project - Lean ICT: Towards Digital Sobriety](https://theshiftproject.org/en/publications/lean-ict/) (2019) - Report on the environmental impact of ICT
+- [The Shift Project - Deploying Digital Sobriety](https://theshiftproject.org/en/publications/deploying-digital-sobriety/) (2020) - Third part of its work on digital technology
 
 ## Books & Publications
 
