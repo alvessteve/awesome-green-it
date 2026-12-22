@@ -59,7 +59,7 @@ The necessity of changing our habits:
 ### Cloud Provider Tools (2024-2025)
 - [Google Cloud Carbon Footprint](https://cloud.google.com/carbon-footprint) - Carbon Sense suite with BigQuery integration
 - [Microsoft Azure Carbon Optimization](https://learn.microsoft.com/en-us/azure/carbon-optimization/overview) - Emissions data and optimization recommendations for Azure resources
-- [AWS Customer Carbon Footprint Tool](https://aws.amazon.com/sustainability/) - Track and forecast AWS usage emissions
+- [AWS Customer Carbon Footprint Tool](https://aws.amazon.com/sustainability/tools/aws-customer-carbon-footprint-tool/) - Track and forecast AWS usage emissions
 
 ### Energy Profiling
 - [Green Software Foundation Impact Framework](https://github.com/Green-Software-Foundation/if) - Framework for calculating environmental impacts
