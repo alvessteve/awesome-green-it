@@ -29,6 +29,7 @@ The necessity of changing our habits:
 
 ### International
 - [Green Software Foundation](https://greensoftware.foundation/) - Building a trusted ecosystem of people, standards, tooling and best practices (2024)
+- [Green Web Foundation](https://www.thegreenwebfoundation.org/) - Tracks how much of the internet runs on green energy
 - [The Shift Project](https://theshiftproject.org/en/thematics/digital/) - Carbon transition think tank focused on digital impacts
 - [Sustainable UX Network](https://sustainableuxnetwork.com/) - Network promoting sustainable UX practices
 
