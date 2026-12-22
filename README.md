@@ -22,7 +22,7 @@ The necessity of changing our habits:
 
 - [Environment Variables](https://podcasts.castplus.fm/environment-variables) - Weekly podcast by Green Software Foundation (100+ episodes, 2024-2025)
 - [Green IO Podcast](https://podcast.greenio.tech/) - Bi-monthly podcast exploring how to reduce digital environmental impact (2024-2025)
-- [Techologie](https://techologie.net/) - French podcast linking technology and ecology
+- [Techologie](https://techologie.net/) (FR) - Podcast linking technology and ecology
 - [Green Tech Pulse](https://podcasts.apple.com/gb/podcast/green-tech-pulse/id1777085295) - Emerging trends in green tech and renewable energy
 
 ## Organizations & Foundations
@@ -33,8 +33,8 @@ The necessity of changing our habits:
 - [Sustainable UX Network](https://sustainableuxnetwork.com/) - Network promoting sustainable UX practices
 
 ### French Organizations
-- [GreenIT.fr](https://www.greenit.fr/) - The main French organization about green IT
-- [Green Code Lab](https://www.greencodelab.fr/) - Association promoting eco-design
+- [GreenIT.fr](https://www.greenit.fr/) (FR) - The main French organization about green IT
+- [Green Code Lab](https://www.greencodelab.fr/) (FR) - Association promoting eco-design
 - [Alliance Green IT](https://alliancegreenit.org/) (FR) - Association for responsible digital technology
 
 ## Standards & Specifications
@@ -64,8 +64,8 @@ The necessity of changing our habits:
 ## Good Practices & Guidelines
 
 ### Frameworks & Checklists
-- [Opquast Checklist - Écoconception Web](https://checklists.opquast.com/ecoconception-web/) - Web eco-design checklist
-- [Collectif GreenIT - Outils](https://collectif.greenit.fr/outils.html) - Collection of green IT tools
+- [Opquast Checklist - Écoconception Web](https://checklists.opquast.com/ecoconception-web/) (FR) - Web eco-design checklist
+- [Collectif GreenIT - Outils](https://collectif.greenit.fr/outils.html) (FR) - Collection of green IT tools
 - [Sustainable Web Design](https://sustainablewebdesign.org/) - Principles and practices
 - [Green the Web](https://greentheweb.com/) - Green UX/UI design for websites and apps
 - [greenai.guide](https://greenai.guide/) - Plain-English guides to cutting the energy, carbon and water use of AI
@@ -104,7 +104,7 @@ The necessity of changing our habits:
 - [Mightybytes](https://www.mightybytes.com/) - Sustainable web design and development
 
 ### Hardware & Infrastructure
-- [Commown](https://commown.coop/) - Eco-responsible hardware rental (fanless computers, laptops, smartphones)
+- [Commown](https://commown.coop/) (FR) - Eco-responsible hardware rental (fanless computers, laptops, smartphones)
 
 ## Conferences & Workshops
 
