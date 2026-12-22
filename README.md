@@ -67,6 +67,14 @@ The necessity of changing our habits:
 - [Scaphandre](https://github.com/hubblo-org/scaphandre) - Energy consumption metrology agent
 - [CodeCarbon](https://codecarbon.io/) - Track and reduce CO2 emissions from your code
 
+## Green AI
+
+- [Awesome Green AI](https://github.com/samuelrince/awesome-green-ai) - Resources for reducing AI environmental impacts
+- [AFNOR SPEC 2314](https://www.boutique.afnor.org/fr-fr/norme/afnor-spec-2314/referentiel-general-pour-lia-frugale-mesurer-et-reduire-limpact-environnemen/fa208976/421140) (FR, 2024) - General framework for frugal AI
+- [EcoLogits](https://ecologits.ai/latest/) - Estimate the environmental footprint of generative AI inference
+- [AI Energy Score](https://huggingface.github.io/AIEnergyScore/) - Comparable energy efficiency ratings for AI models
+- [ML.ENERGY Leaderboard](https://ml.energy/leaderboard/) - Energy consumption of generative AI models
+
 ## Good Practices & Guidelines
 
 ### Frameworks & Checklists
@@ -86,7 +94,6 @@ The necessity of changing our habits:
 
 - [Awesome Green Software](https://github.com/Green-Software-Foundation/awesome-green-software) - Curated by Green Software Foundation
 - [GitHub Green Software Directory](https://github.com/github/GreenSoftwareDirectory) - GitHub's curated directory of green software tools
-- [Awesome Green AI](https://github.com/samuelrince/awesome-green-ai) - Resources for reducing AI environmental impacts
 - [Awesome Sustainable Technology](https://github.com/OpenEnergyPlatform/awesome-sustainable-technology) - Open development for sustainable technology
 - [Awesome Low-tech](https://github.com/Antharia/awesome-lowtech) - Similar curation list about low-tech approaches
 
