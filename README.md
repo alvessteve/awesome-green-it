@@ -25,7 +25,7 @@ The necessity of changing our habits:
 
 - [Environment Variables](https://podcasts.castplus.fm/environment-variables) - Weekly podcast by Green Software Foundation (100+ episodes, 2024-2025)
 - [Green IO Podcast](https://podcast.greenio.tech/) - Bi-monthly podcast exploring how to reduce digital environmental impact (2024-2025)
-- [Techologie](https://techologie.net/episodes.html) - French podcast linking technology and ecology
+- [Techologie](https://techologie.net/) - French podcast linking technology and ecology
 - [Sustainable Tech Podcast](https://sustainabletechpodcast.com/) - Stories from tech startups using technology for environmental and social change
 - [Green Tech Pulse](https://podcasts.apple.com/gb/podcast/green-tech-pulse/id1777085295) - Emerging trends in green tech and renewable energy
 
