@@ -13,7 +13,7 @@ The necessity of changing our habits:
 
 ### Recent Publications (2024-2025)
 - [Digital Sustainability: Leveraging Digital Technology to Combat Climate Change](https://link.springer.com/book/10.1007/978-3-031-61749-2) - Open access book (Springer, 2024) on digital technology for climate action
-- [EcoDesign for Sustainable Products, Services and Social Systems](https://link.springer.com/book/10.1007/978-981-99-3818-6) - Comprehensive guide on circular economy and digital technologies (Springer, 2024)
+- [EcoDesign for Sustainable Products, Services and Social Systems](https://link.springer.com/book/10.1007/978-981-99-3818-6) (2023) - Proceedings volume on eco-design (Springer)
 - [Eco-Conscious Software Development: A Comprehensive Guide for Sustainable Practices](https://link.springer.com/chapter/10.1007/978-3-031-63543-4_2) - Latest practices in sustainable software (Springer, 2024)
 
 ### Classic Resources
