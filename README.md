@@ -53,6 +53,7 @@ The necessity of changing our habits:
 
 ### Carbon Measurement
 - [Website Carbon Calculator](https://www.websitecarbon.com/) - Calculate your website's CO2 emissions
+- [EcoIndex](https://ecoindex.fr/) (FR) - Assess the performance and environmental footprint of a web page
 - [Digital Carbon Online](https://www.digitalcarbon.online/) - Website carbon footprint calculator
 - [Cloud Carbon Footprint](https://www.cloudcarbonfootprint.org/) - Open source tool to measure cloud carbon emissions
 - [Green Metrics Tool](https://github.com/green-coding-solutions/green-metrics-tool) - Measure the energy consumption and carbon emissions of software
