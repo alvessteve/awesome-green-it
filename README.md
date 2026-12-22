@@ -1,4 +1,4 @@
-# awesome-green-it
+# awesome-green-it [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 An awesome list of sites/books/tools/podcasts about green IT and sustainable software engineering. Because ecology matters!
 
