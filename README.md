@@ -66,6 +66,7 @@ The necessity of changing our habits:
 ### Energy Profiling
 - [Green Software Foundation Impact Framework](https://github.com/Green-Software-Foundation/if) - Framework for calculating environmental impacts
 - [Scaphandre](https://github.com/hubblo-org/scaphandre) - Energy consumption metrology agent
+- [Kepler](https://sustainable-computing.io/) - Attribute energy use to Kubernetes workloads
 - [CodeCarbon](https://codecarbon.io/) - Track and reduce CO2 emissions from your code
 
 ## Green AI
