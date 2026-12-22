@@ -35,6 +35,7 @@ The necessity of changing our habits:
 ### French Organizations
 - [GreenIT.fr](https://www.greenit.fr/) (FR) - The main French organization about green IT
 - [Green Code Lab](https://www.greencodelab.fr/) (FR) - Association promoting eco-design
+- [Institut du Numérique Responsable](https://institutnr.org/) (FR) - Green IT, digital sobriety, inclusion and ethics
 - [Alliance Green IT](https://alliancegreenit.org/) (FR) - Association for responsible digital technology
 
 ## Regulation
