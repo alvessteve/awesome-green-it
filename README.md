@@ -98,7 +98,7 @@ The necessity of changing our habits:
 - [Sustainable Software Engineering: Green Practices in 2025](https://techyknow.com/sustainable-software-engineering/)
 
 ### Classic Articles
-- [De l'éco-conception logicielle](https://blog.netapsys.fr/de-leco-conception-logicielle-12/)
+- [De l'éco-conception logicielle](http://web.archive.org/web/20160605101323/http://blog.netapsys.fr:80/de-leco-conception-logicielle-12/)
 - [OCTO Technology - Green IT Articles](https://blog.octo.com/tag/green-it/)
 - [Impact écologique du numérique](https://www.24joursdeweb.fr/2018/impact-ecologique-du-numerique/)
 - [Carbon Footprint of the Internet](https://www.mightybytes.com/blog/carbon-footprint-internet/)
