@@ -11,15 +11,12 @@ The necessity of changing our habits:
 
 ## Books & Publications
 
-### Recent Publications (2024-2025)
-- [Digital Sustainability: Leveraging Digital Technology to Combat Climate Change](https://link.springer.com/book/10.1007/978-3-031-61749-2) - Open access book (Springer, 2024) on digital technology for climate action
+- [Digital Sustainability: Leveraging Digital Technology to Combat Climate Change](https://link.springer.com/book/10.1007/978-3-031-61749-2) (2024) - Open access book (Springer) on digital technology for climate action
 - [EcoDesign for Sustainable Products, Services and Social Systems](https://link.springer.com/book/10.1007/978-981-99-3818-6) (2023) - Proceedings volume on eco-design (Springer)
-- [Eco-Conscious Software Development: A Comprehensive Guide for Sustainable Practices](https://link.springer.com/chapter/10.1007/978-3-031-63543-4_2) - Latest practices in sustainable software (Springer, 2024)
-
-### Classic Resources
-- [115+ bonnes pratiques d'éco-conception web](https://ecoconceptionweb.com/) - French book with 115+ good practices for web eco-design
-- [Designing for Sustainability](https://www.amazon.com/dp/1491935774) - A guide to building greener digital products and services (O'Reilly)
-- [Green Patterns - Manuel d'éco-conception des logiciels](http://www.lulu.com/shop/green-code-lab/green-patterns-manuel-d%C3%A9co-conception-des-logiciels/paperback/product-18870559.html)
+- [Eco-Conscious Software Development: A Comprehensive Guide for Sustainable Practices](https://link.springer.com/chapter/10.1007/978-3-031-63543-4_2) (2024) - Book chapter on sustainable software practices (Springer)
+- [115+ bonnes pratiques d'éco-conception web](https://ecoconceptionweb.com/) (FR) - French book with 115+ good practices for web eco-design
+- [Designing for Sustainability](https://www.amazon.com/dp/1491935774) (2016) - A guide to building greener digital products and services (O'Reilly)
+- [Green Patterns - Manuel d'éco-conception des logiciels](http://www.lulu.com/shop/green-code-lab/green-patterns-manuel-d%C3%A9co-conception-des-logiciels/paperback/product-18870559.html) (FR) - Software eco-design handbook
 
 ## Podcasts
 
