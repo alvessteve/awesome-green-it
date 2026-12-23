@@ -1,0 +1,21 @@
+name: links
+
+on:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          # 403 and 429 are accepted: several sites block automated checks
+          args: --no-progress --accept '200..=299,403,429' --max-retries 3 --timeout 30 README.md CONTRIBUTING.md
+          fail: true
