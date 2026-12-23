@@ -73,6 +73,7 @@ The necessity of changing our habits:
 - [Collectif GreenIT - Outils](https://collectif.greenit.fr/outils.html) - Collection of green IT tools
 - [Sustainable Web Design](https://sustainablewebdesign.org/) - Principles and practices
 - [Green the Web](https://greentheweb.com/) - Green UX/UI design for websites and apps
+- [greenai.guide](https://greenai.guide/) - Plain-English guides to cutting the energy, carbon and water use of AI
 
 ### Programming Languages & Performance
 - Energy-efficient languages (2024 research): C, C++, Rust are the most energy-efficient
